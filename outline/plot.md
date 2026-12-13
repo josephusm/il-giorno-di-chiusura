@@ -10,6 +10,8 @@ acts:
 
 # Arco breve — riesame del 17 novembre 2026
 
+**Aggiornamento stesura, 13 dicembre:** prima bozza di 01 Le chiavi, 1259 parole, dal mazzo al fermo. Sette capitoli ancora vuoti; nessuna modifica alle scelte dell'arco. Le diciture di zero parole nei resoconti precedenti sono storiche. Prossimo solo controllo minimo della disposizione esterna per 02; morte ancora provvisoria e da giudicare sulla sequenza stesa 01–03 prima di 04.
+
 ## Decisione
 
 La catena delle scelte regge al livello del concept come **romanzo breve della consegna fallita**, non come indagine che prometta la spiegazione completa dell’aggressione. Resta una vulnerabilità: la morte può risultare sproporzionata rispetto a questo arco; il riesame non la considera già risolta dalla rottura della fiducia. Mantengo l’uscita di Nora e la partenza tardiva di Alma; cambio l’ordine del passaggio decisivo: **Nora riceve e legge il quaderno completo prima della propria decisione definitiva**. Non deve lasciare per ignoranza di una carta che il finale rende disponibile subito dopo. La consegna le permette di giudicare meglio Alma; non obbliga a restituirle fiducia.

@@ -1,5 +1,9 @@
 # Il giorno di chiusura
 
+## Stato della stesura — 13 dicembre 2026
+
+Prima stesura 01 Le chiavi completata: 1259 parole, sette gusci ancora vuoti. Dal mazzo al fermo, senza anticipare controllo esterno o Enzo; sinossi e scelte dell'arco invariate. Prossimo solo controllo circoscritto della disposizione esterna per 02, non ricerca generica. Le diciture di assenza di prosa nei resoconti datati sotto descrivono quelle sessioni, non lo stato corrente. Morte da giudicare sulla sequenza stesa 01–03 prima di 04; nessuna build o traduzione.
+
 ## Sinossi di concept — tre frasi
 
 Alma, manutentrice dell'impianto del ghiaccio in un piccolo porto immaginario, vuole fare tre settimane di viaggio con sua sorella e tornare a un lavoro che non dipenda più soltanto da lei. Il giorno della consegna, il suo vecchio socio Dario aggredisce il contabile sotto gli occhi di un autista; dopo la morte del ferito, mentre alla nuova collega Nora vengono contestati lavoro e documentazione, Alma cerca di capire quali interventi abbia davvero garantito con la propria firma. Nel tentativo di difendere Nora, Alma le consegna anche le tracce della propria firma senza verifica e deve accettare un limite: non sarà lei a decidere se la collega resterà, né se al ritorno ci sarà ancora il suo posto.
