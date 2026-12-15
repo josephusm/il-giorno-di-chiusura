@@ -1,8 +1,8 @@
 # Il giorno di chiusura
 
-## Stato della stesura — 13 dicembre 2026
+## Stato della stesura — 15 dicembre 2026
 
-Prima stesura 01 Le chiavi completata: 1259 parole, sette gusci ancora vuoti. Dal mazzo al fermo, senza anticipare controllo esterno o Enzo; sinossi e scelte dell'arco invariate. Prossimo solo controllo circoscritto della disposizione esterna per 02, non ricerca generica. Le diciture di assenza di prosa nei resoconti datati sotto descrivono quelle sessioni, non lo stato corrente. Morte da giudicare sulla sequenza stesa 01–03 prima di 04; nessuna build o traduzione.
+Prima stesura 01 Le chiavi completata: 1259 parole, sette gusci ancora vuoti. Dal mazzo al fermo, senza anticipare controllo esterno o Enzo; sinossi e scelte dell'arco invariate. Controllo circoscritto della disposizione esterna completato il 15 dicembre in notes/confronto-osservabile.md: coerenza spaziale inventata, non convalida ottica o clinica. Nessuna prosa aggiunta oggi; prossimo solo prima stesura 02, Sul piazzale. Le diciture di assenza di prosa nei resoconti datati sotto descrivono quelle sessioni, non lo stato corrente. Morte da giudicare sulla sequenza stesa 01–03 prima di 04; nessuna build o traduzione.
 
 ## Sinossi di concept — tre frasi
 

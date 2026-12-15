@@ -10,7 +10,7 @@ acts:
 
 # Arco breve — riesame del 17 novembre 2026
 
-**Aggiornamento stesura, 13 dicembre:** prima bozza di 01 Le chiavi, 1259 parole, dal mazzo al fermo. Sette capitoli ancora vuoti; nessuna modifica alle scelte dell'arco. Le diciture di zero parole nei resoconti precedenti sono storiche. Prossimo solo controllo minimo della disposizione esterna per 02; morte ancora provvisoria e da giudicare sulla sequenza stesa 01–03 prima di 04.
+**Aggiornamento stesura, 13 dicembre:** prima bozza di 01 Le chiavi, 1259 parole, dal mazzo al fermo. Sette capitoli ancora vuoti; nessuna modifica alle scelte dell'arco. Le diciture di zero parole nei resoconti precedenti sono storiche. Controllo minimo della disposizione esterna completato il 15 dicembre in notes/confronto-osservabile.md, non rilievo o convalida ottica/clinica; nessuna prosa aggiunta. Prossimo solo prima stesura 02, Sul piazzale; morte ancora provvisoria e da giudicare sulla sequenza stesa 01–03 prima di 04.
 
 ## Decisione
 
