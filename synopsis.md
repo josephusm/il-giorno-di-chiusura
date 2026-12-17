@@ -1,8 +1,8 @@
 # Il giorno di chiusura
 
-## Stato della stesura — 15 dicembre 2026
+## Stato della stesura — 17 dicembre 2026
 
-Prima stesura 01 Le chiavi completata: 1259 parole, sette gusci ancora vuoti. Dal mazzo al fermo, senza anticipare controllo esterno o Enzo; sinossi e scelte dell'arco invariate. Controllo circoscritto della disposizione esterna completato il 15 dicembre in notes/confronto-osservabile.md: coerenza spaziale inventata, non convalida ottica o clinica. Nessuna prosa aggiunta oggi; prossimo solo prima stesura 02, Sul piazzale. Le diciture di assenza di prosa nei resoconti datati sotto descrivono quelle sessioni, non lo stato corrente. Morte da giudicare sulla sequenza stesa 01–03 prima di 04; nessuna build o traduzione.
+Prima stesura 01 Le chiavi: 1259 parole; 02 Sul piazzale: 1205 parole, totale 2464 e sei gusci ancora vuoti. 02 steso e riletto il 17 dicembre, dal confronto fotografico provvisorio al soccorso e al racconto volontario dell'autista dopo la presa in carico. Enzo vivo e rifiuto di altro aiuto prima dell'allarme; Alma non vede il gesto, nessun patto privato o dato clinico acquisito, taglio prima della notizia della morte. Sinossi e scelte dell'arco invariate, non convalidate. Il controllo spaziale del 15 dicembre resta una specificazione inventata, non prova ottica o clinica. Prossimo solo prima stesura 03 Il foglio intero, poi riesame separato della sequenza 01–03 prima di 04. Le diciture di assenza di prosa nei resoconti datati sotto sono storiche. Nessuna build o traduzione.
 
 ## Sinossi di concept — tre frasi
 
