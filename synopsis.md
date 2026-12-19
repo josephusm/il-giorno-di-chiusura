@@ -1,8 +1,8 @@
 # Il giorno di chiusura
 
-## Stato della stesura — 17 dicembre 2026
+## Stato della stesura — 19 dicembre 2026
 
-Prima stesura 01 Le chiavi: 1259 parole; 02 Sul piazzale: 1205 parole, totale 2464 e sei gusci ancora vuoti. 02 steso e riletto il 17 dicembre, dal confronto fotografico provvisorio al soccorso e al racconto volontario dell'autista dopo la presa in carico. Enzo vivo e rifiuto di altro aiuto prima dell'allarme; Alma non vede il gesto, nessun patto privato o dato clinico acquisito, taglio prima della notizia della morte. Sinossi e scelte dell'arco invariate, non convalidate. Il controllo spaziale del 15 dicembre resta una specificazione inventata, non prova ottica o clinica. Prossimo solo prima stesura 03 Il foglio intero, poi riesame separato della sequenza 01–03 prima di 04. Le diciture di assenza di prosa nei resoconti datati sotto sono storiche. Nessuna build o traduzione.
+Prime stesure 01 Le chiavi (1259 parole), 02 Sul piazzale (1205) e 03 Il foglio intero (1141): totale 3605 e cinque gusci vuoti. 03 steso e riletto il 19 dicembre: notizia familiare a J+1, intervallo prima delle carte, foglio subito e quadro mancato ancora tale; Nora consegna il proprio resoconto attuale, ricevuto senza attendere la versione comune. Taglio alla richiesta della segnalazione originaria, quaderno non consegnato. Nessun atto, patto privato, clinica o causa della morte acquisiti. Sinossi e scelte dell'arco invariate, non convalidate. Prossimo solo riesame separato della sequenza stesa 01–03 prima di 04: giudicare sul testo il peso della morte e confrontare la variante non mortale, non adottarla di nascosto. Nessuna build o traduzione; le diciture di assenza di prosa nei resoconti datati sotto sono storiche.
 
 ## Sinossi di concept — tre frasi
 

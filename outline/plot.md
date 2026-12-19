@@ -10,7 +10,7 @@ acts:
 
 # Arco breve — riesame del 17 novembre 2026
 
-**Aggiornamento stesura, 17 dicembre:** prima bozza di 01 Le chiavi, 1259 parole, e 02 Sul piazzale, 1205 parole: totale 2464, sei capitoli ancora vuoti. 02 dal confronto fotografico provvisorio al soccorso e al racconto dell'autista dopo la presa in carico; Enzo vivo prima dell'allarme, fonte unica per il gesto, nessuna notizia della morte o accesso al patto privato. Nessuna modifica alle scelte dell'arco o convalida tecnica. Le diciture di zero parole nei resoconti precedenti sono storiche; controllo esterno del 15 dicembre inventato, non rilievo. Prossimo solo prima stesura 03 Il foglio intero, poi riesame separato di 01–03 prima di 04: morte ancora provvisoria, offerta e due rifiuti invariati.
+**Aggiornamento stesura, 19 dicembre:** prime stesure 01 Le chiavi (1259 parole), 02 Sul piazzale (1205) e 03 Il foglio intero (1141): totale 3605, cinque gusci vuoti. 03 dalla notizia familiare a J+1 al resoconto di Nora ricevuto oggi e alla richiesta della segnalazione originaria; foglio intero subito, quadro mancato ancora tale, quaderno non consegnato. Nessuna modifica alle scelte dell'arco o convalida tecnica/emotiva. Prossimo solo riesame separato della sequenza stesa 01–03 prima di 04, incluso confronto con la variante non mortale senza adottarla di nascosto. Morte ancora provvisoria, offerta e due rifiuti invariati. Le diciture di zero parole nei resoconti precedenti sono storiche; controllo esterno inventato, non rilievo.
 
 ## Decisione
 
