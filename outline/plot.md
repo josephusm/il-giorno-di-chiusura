@@ -10,7 +10,7 @@ acts:
 
 # Arco breve — riesame del 17 novembre 2026
 
-**Aggiornamento stesura, 19 dicembre:** prime stesure 01 Le chiavi (1259 parole), 02 Sul piazzale (1205) e 03 Il foglio intero (1141): totale 3605, cinque gusci vuoti. 03 dalla notizia familiare a J+1 al resoconto di Nora ricevuto oggi e alla richiesta della segnalazione originaria; foglio intero subito, quadro mancato ancora tale, quaderno non consegnato. Nessuna modifica alle scelte dell'arco o convalida tecnica/emotiva. Prossimo solo riesame separato della sequenza stesa 01–03 prima di 04, incluso confronto con la variante non mortale senza adottarla di nascosto. Morte ancora provvisoria, offerta e due rifiuti invariati. Le diciture di zero parole nei resoconti precedenti sono storiche; controllo esterno inventato, non rilievo.
+**Aggiornamento editoriale, 21 dicembre:** 01–03 in prima stesura, 3605 parole e cinque gusci vuoti. Riesame concluso in `notes/riesame-della-sequenza-stesa-01-03.md`: **ritirata la morte come esito adottato, scelta la sopravvivenza di Enzo**. Il no e il soccorso conservano peso, mentre il futuro cancellato dalla morte è giudicato sproporzionato alla sequenza stesa. **Decisione non ancora applicata alla prosa e all'arco datato sotto**: 03 annuncia ancora la morte. Prossimo solo revisione di 03 con esito non mortale, snellimento del foglio/glosse e allineamenti dipendenti, inclusi 04/08 e descrizione del progetto. Nessuna stesura 04 nello stesso turno, nessun riesame astratto duplicato o indizio nuovo. Gesto/soccorso, offerta pagata e due rifiuti distinti invariati.
 
 ## Decisione
 

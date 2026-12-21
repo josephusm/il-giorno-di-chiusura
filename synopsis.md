@@ -1,8 +1,8 @@
 # Il giorno di chiusura
 
-## Stato della stesura — 19 dicembre 2026
+## Stato editoriale — 21 dicembre 2026
 
-Prime stesure 01 Le chiavi (1259 parole), 02 Sul piazzale (1205) e 03 Il foglio intero (1141): totale 3605 e cinque gusci vuoti. 03 steso e riletto il 19 dicembre: notizia familiare a J+1, intervallo prima delle carte, foglio subito e quadro mancato ancora tale; Nora consegna il proprio resoconto attuale, ricevuto senza attendere la versione comune. Taglio alla richiesta della segnalazione originaria, quaderno non consegnato. Nessun atto, patto privato, clinica o causa della morte acquisiti. Sinossi e scelte dell'arco invariate, non convalidate. Prossimo solo riesame separato della sequenza stesa 01–03 prima di 04: giudicare sul testo il peso della morte e confrontare la variante non mortale, non adottarla di nascosto. Nessuna build o traduzione; le diciture di assenza di prosa nei resoconti datati sotto sono storiche.
+Prime stesure 01–03: 1259, 1205 e 1141 parole, totale 3605; cinque gusci vuoti. Riesame concluso in `notes/riesame-della-sequenza-stesa-01-03.md`: **ritirata la morte come esito adottato, scelta la sopravvivenza di Enzo**, mantenendo aggressione e soccorso. È una decisione editoriale **non ancora applicata**: 03 annuncia ancora la morte; sinossi e materiali datati sotto sono la versione precedente da allineare nella revisione di 03, non una seconda trama attiva. Prossimo unico task: revisionare solo 03 con aggiornamento familiare non clinico e tagli alle ripetizioni del foglio/glosse; allineare i materiali dipendenti, inclusi richiami in 04/08. Nessuna stesura 04 nello stesso turno. Offerta pagata, due rifiuti e quaderno non ancora consegnato invariati. Nessuna build o traduzione.
 
 ## Sinossi di concept — tre frasi
 
