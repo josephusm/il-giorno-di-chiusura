@@ -4,6 +4,8 @@ title: "Confronto osservabile"
 
 # Confronto osservabile — 11 novembre 2026
 
+*Dal 23 dicembre l'esito corrente è non mortale (03): spazio, gesto, soccorso e testimonianza di 02 restano invariati. Il registro dell'11 novembre conserva l'esito allora previsto.*
+
 ## Controllo minimo per la stesura 02 — 15 dicembre 2026
 
 **Autoprompt:** precisare accessi, sosta, ostacoli e ordine delle percezioni usando 01 steso e outline 02. Unico task, non scena o nuova pianta dell'intero porto. Checkpoint grezzo salvato prima dello sviluppo. **Specificazione spaziale inventata**, non rilievo, simulazione della caduta o verifica di sicurezza. Le quote e i raggi della scala interna non vengono trasferiti qui.

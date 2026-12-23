@@ -4,6 +4,8 @@ title: "Ricognizione delle copie comuni"
 
 # Ricognizione delle copie comuni — 19 novembre 2026
 
+*Registro del 19 novembre. Il messaggio di J+1 ora riferisce il ricovero di Enzo (revisione di 03 del 23 dicembre). Il mandato e la sequenza delle copie restano invariati.*
+
 ## Autoprompt e perimetro
 
 Un solo task: rendere eseguibile la ricognizione delle schede firmate da Alma, fino alla ricezione del quaderno e del quadro provvisorio. Nota creata con writekit; checkpoint grezzo salvato prima dello sviluppo. Input chiuso: copie ordinarie di schede e fatture, foglio di avvio, relazione di Nora, osservazioni e fotografie già raccolte, quaderno di Alma. Nessun reperto, ammissione privata, nuova condizione della proroga o fonte. Specificazione organizzativa inventata, non audit o potere giuridico reale. Concept, non scena.

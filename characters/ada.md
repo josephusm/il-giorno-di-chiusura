@@ -8,7 +8,7 @@ relationships: []
 
 # Ada
 
-Scheda provvisoria di concept — 27 ottobre 2026. È la sorella di Alma; non un premio, un alibi o un testimone del delitto.
+Scheda provvisoria di concept — 27 ottobre 2026. È la sorella di Alma; non un premio, un alibi o un testimone dell'aggressione.
 
 ## Il suo viaggio
 
@@ -16,9 +16,9 @@ Ha ottenuto tre settimane libere e preparato un cammino lungo una costa che non 
 
 Ada non parte per guarire Alma dal lavoro. Le vuole bene e ha voglia di stare con lei. Ha anche paura di fare da sola il primo tratto; la partenza non le costa soltanto qualche telefonata in meno.
 
-## Una decisione anteriore al delitto
+## Una partenza fissata prima dell'aggressione
 
-Ha comunicato prima della consegna che non sposterà ancora la data. Le prime stanze sono prenotate; non usa la morte per inventare un ultimatum. Dopo il ritrovamento conferma la partenza, anche se dovrà pagare da sola una camera prevista per due e cambiare una tappa che la preoccupa.
+Ha comunicato prima della consegna che non sposterà ancora la data. Le prime stanze sono prenotate. Nella telefonata di J+1 apprende da Alma del ricovero di Enzo e dell'atto riferito dall'autista: ascolta e conferma la partenza, anche se dovrà pagare da sola una camera prevista per due e cambiare una tappa che la preoccupa.
 
 Potrebbe cancellare e restare ad aspettare. Non lo fa. Lascia ad Alma la possibilità di raggiungerla, senza garantire che recupereranno tutte e tre le settimane. L'itinerario continua a cambiare anche senza di lei.
 

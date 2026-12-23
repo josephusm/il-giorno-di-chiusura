@@ -22,7 +22,7 @@ Mantiene l'impianto del ghiaccio della cooperativa in un porto inventato. Ha con
 
 ## Arc
 
-Vuole partire per tre settimane con la sorella e tornare al suo lavoro, non abbandonarlo. Il passaggio di consegne e il delitto mettono in conflitto il desiderio di proteggere la nuova collega e l'abitudine a decidere per lei.
+Vuole partire per tre settimane con la sorella e tornare al suo lavoro, non abbandonarlo. Il passaggio di consegne e l'aggressione mettono in conflitto il desiderio di proteggere la nuova collega e l'abitudine a decidere per lei.
 
 ## Notes
 

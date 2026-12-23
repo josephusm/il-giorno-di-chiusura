@@ -4,6 +4,8 @@ title: "Conflitto di consegna"
 
 # Conflitto di consegna — 15 novembre 2026
 
+*Registro del 15 novembre. Dal 23 dicembre l'esito corrente è il ricovero in 03, non la morte. Le scadenze e le condizioni del lavoro restano quelle di questa scheda.*
+
 ## Autoprompt e perimetro
 
 Un solo task: presa in carico, contestazione e proroga nello stesso conflitto. Nota creata con writekit, salvata prima come checkpoint grezzo, poi sviluppata, riletta e rivista. La revisione distingue conferma attesa e promessa automatica e dà ai soci una ragione circoscritta per conservare il parere di Alma. Dare a Nora una mancanza propria senza imputarle il guasto; provare la possibilità di restare pagata e dissentire. Invenzioni organizzative di concept, non un contratto reale o una valutazione giuridica. Nessuna scena, capitolo o nuova prova del passato privato.

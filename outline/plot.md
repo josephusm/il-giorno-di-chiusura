@@ -3,18 +3,18 @@ acts:
   - name: "Consegna"
     summary: "Il fermo e l’aggressione interrompono il congedo. Alma prova a difendere Nora con la propria reputazione, mentre trattiene il quaderno completo."
   - name: "Ricognizione"
-    summary: "Le copie comuni non ricostruiscono il delitto. Distinguere lavori veri e chiusure non verificate porta Alma a consegnare anche la propria firma."
+    summary: "Le copie comuni servono a decidere i lavori, non a ricostruire l’aggressione. Distinguere lavori veri e chiusure non verificate porta Alma a consegnare anche la propria firma."
   - name: "Partenze"
     summary: "Nora legge il quaderno prima di decidere e lascia comunque. Alma può ancora restare pagata, ma raggiunge Ada senza conservare il controllo del seguito."
 ---
 
 # Arco breve — riesame del 17 novembre 2026
 
-**Aggiornamento editoriale, 21 dicembre:** 01–03 in prima stesura, 3605 parole e cinque gusci vuoti. Riesame concluso in `notes/riesame-della-sequenza-stesa-01-03.md`: **ritirata la morte come esito adottato, scelta la sopravvivenza di Enzo**. Il no e il soccorso conservano peso, mentre il futuro cancellato dalla morte è giudicato sproporzionato alla sequenza stesa. **Decisione non ancora applicata alla prosa e all'arco datato sotto**: 03 annuncia ancora la morte. Prossimo solo revisione di 03 con esito non mortale, snellimento del foglio/glosse e allineamenti dipendenti, inclusi 04/08 e descrizione del progetto. Nessuna stesura 04 nello stesso turno, nessun riesame astratto duplicato o indizio nuovo. Gesto/soccorso, offerta pagata e due rifiuti distinti invariati.
+**Aggiornamento editoriale, 23 dicembre:** applicata la scelta del 21 dicembre: Enzo sopravvive; in 03 la famiglia lo dice vivo e ricoverato, senza prognosi nota ad Alma. 03 riveduto, 899 parole; 01–03 a 3363 e cinque gusci vuoti. Gesto, soccorso, offerta pagata e due rifiuti distinti invariati. Prossimo solo prima stesura 04, dal quaderno rinviato al mandato sulle copie comuni.
 
 ## Decisione
 
-La catena delle scelte regge al livello del concept come **romanzo breve della consegna fallita**, non come indagine che prometta la spiegazione completa dell’aggressione. Resta una vulnerabilità: la morte può risultare sproporzionata rispetto a questo arco; il riesame non la considera già risolta dalla rottura della fiducia. Mantengo l’uscita di Nora e la partenza tardiva di Alma; cambio l’ordine del passaggio decisivo: **Nora riceve e legge il quaderno completo prima della propria decisione definitiva**. Non deve lasciare per ignoranza di una carta che il finale rende disponibile subito dopo. La consegna le permette di giudicare meglio Alma; non obbliga a restituirle fiducia.
+La catena delle scelte regge al livello del concept come **romanzo breve della consegna fallita**, non come indagine che prometta la spiegazione completa dell’aggressione. L'aggressione resta grave senza chiudere per sempre il futuro di Enzo o il suo diritto di contraddire Alma. Mantengo l’uscita di Nora e la partenza tardiva di Alma; cambio l’ordine del passaggio decisivo: **Nora riceve e legge il quaderno completo prima della propria decisione definitiva**. Non deve lasciare per ignoranza di una carta che il finale rende disponibile subito dopo. La consegna le permette di giudicare meglio Alma; non obbliga a restituirle fiducia.
 
 È un arco di concept adottato, non un ordine di capitoli né una tenuta già provata in scena. Checkpoint grezzo salvato prima dello sviluppo; rilettura e revisione distinguono le due decisioni finali e il limite della promessa noir. Nessuna modifica ai termini della proroga del 15 novembre.
 
@@ -24,17 +24,17 @@ Alma prepara tre settimane con Ada e il ritorno a un lavoro meno dipendente da l
 
 Durante il confronto fisico già chiesto da Nora compare l’acqua; Nora ferma la macchina. Alma riconosce provvisoriamente il tubo segnato mesi prima. Sa già di aver chiuso la sostituzione sulla parola di Dario. Il guasto non le rivela un errore che aveva dimenticato: minaccia il modo in cui si era abituata a giustificarlo. La somiglianza del tubo apre una discrepanza, non prova mancata installazione, sabotaggio o responsabilità per la perdita.
 
-Il primo cambiamento è concreto: la firma finale non arriva. Alma può ancora pensare di sistemare il passaggio con Nora e partire. Ada ha già detto che non rinvierà ancora; non inventa questa condizione dopo la morte.
+Il primo cambiamento è concreto: la firma finale non arriva. Alma può ancora pensare di sistemare il passaggio con Nora e partire. Ada ha già detto che non rinvierà ancora; non inventa questa condizione dopo l'aggressione.
 
 ## 2. La garanzia personale non chiude il fermo
 
-Il colloquio privato Dario/Enzo non viene narrato fuori dal POV. All’allarme Alma e Nora escono; soccorso immediato, morte successiva. L’autista racconta presto e volontariamente ad Alma la presa, la trazione e l’inizio della caduta osservati sulla scala esterna. È una fonte fallibile, non un verbale, una diagnosi o la conoscenza del movente. Non lasciare il lettore in attesa di scoprire un altro aggressore.
+Il colloquio privato Dario/Enzo non viene narrato fuori dal POV. All’allarme Alma e Nora escono e il soccorso è immediato. A J+1 la famiglia fa sapere ai colleghi che Enzo è vivo e ricoverato; non dà una prognosi. L’autista racconta presto e volontariamente ad Alma la presa, la trazione e l’inizio della caduta osservati sulla scala esterna. È una fonte fallibile, non un verbale, una diagnosi o la conoscenza del movente. Non lasciare il lettore in attesa di scoprire un altro aggressore.
 
-La morte interrompe il confronto per cui Enzo era arrivato; non trasforma ogni foglio della cooperativa in un reperto né dà ad Alma il suo fascicolo. Il racconto dell’atto incrina inoltre la persona alla cui parola Alma aveva affidato una verifica. Non dimostra che tutti i lavori di Dario fossero falsi. È questa rottura di un rapporto concreto, non un obbligo di risolvere il delitto, che entra nella sua scelta.
+L'aggressione interrompe il confronto per cui Enzo era arrivato; non trasforma ogni foglio della cooperativa in un reperto né dà ad Alma il suo fascicolo. Il racconto dell’atto incrina inoltre la persona alla cui parola Alma aveva affidato una verifica. Non dimostra che tutti i lavori di Dario fossero falsi. È questa rottura di un rapporto concreto, non un obbligo di ricostruire l'aggressione, che entra nella sua scelta.
 
-Nella contestazione sul lavoro il foglio intero ridimensiona presto l’accusa estesa a Nora. Resta il quadro non consegnato. Alma offre la propria garanzia e propone di completare insieme le carte prima di distribuirle; Nora deposita invece il proprio resoconto, senza retrodatazioni, e chiede la segnalazione originaria. Alma mostra la fotografia ma rinvia il quaderno intero: vuole prima accompagnare la propria chiusura con una spiegazione. Il ritardo è una sua azione, non un allegato irreperibile. Ada parte; Alma perde giorni effettivi, anche mentre pensa di agire per gli altri.
+Nella contestazione sul lavoro il foglio intero ridimensiona presto l’accusa estesa a Nora. Resta il quadro non consegnato. Alma offre la propria garanzia e propone di completare insieme le carte prima di distribuirle; Nora deposita invece il proprio resoconto, senza retrodatazioni, e chiede la segnalazione originaria. Alma rimanda alla fotografia già vista ma rinvia il quaderno intero: vuole prima accompagnare la propria chiusura con una spiegazione. Il ritardo è una sua azione, non un allegato irreperibile. Ada parte; Alma perde giorni effettivi, anche mentre pensa di agire per gli altri.
 
-## 3. Il lavoro di confronto toglie un alibi, non risolve il delitto
+## 3. Il lavoro di confronto non spiega l'aggressione
 
 Alma chiede ai soci una ricognizione dei soli interventi firmati da lei, usando le copie comuni autorizzate per decidere quali lavori restino da fare o da pagare. Nora partecipa al confronto senza sospendere la propria relazione. Il centro non è una successione di carte sempre più compromettenti: emergono anche lavori reali. Alma deve smettere sia di usare quel lavoro vero come assoluzione della firma sia di trattare ogni vecchia pratica come una frode perché Dario ha aggredito Enzo.
 
@@ -66,9 +66,9 @@ Alma raggiunge Ada più avanti lungo la costa. Ada ha cambiato una tappa e non r
 - **Consegnato il quaderno, Nora può ancora restare.** Mantengo il rifiuto come scelta rischiosa del personaggio, non come esito necessario di un’offerta abusiva. Fallisce se la scena deve nascondere paga, riserve o riesame.
 - **Uscita Nora, Alma può ancora restare.** Le due partenze non sono un unico voto morale. Fallisce se la proposta sparisce per far sembrare obbligata quella di Alma.
 - **Tolto il ricatto dal sapere del POV, il finale continua a funzionare.** Nessun fascicolo o confessione deve premiare Alma con la soluzione totale. Non seminare il patto privato come enigma che questo arco prometta di sciogliere.
-- **Tolto il delitto, una storia di consegna sarebbe ancora possibile.** Qui l’aggressione spezza la fiducia di Alma in Dario e interrompe il confronto con Enzo; deve lasciare dolore, shock e assenza, non soltanto un comodo rinvio della partenza. Se in stesura resta solo un gancio spettacolare, ridimensionare o cambiare quella scelta invece di aggiungere un secondo mistero. La morte non è un test tecnico della firma.
+- **Tolto l'attacco a Enzo, una storia di consegna sarebbe ancora possibile.** Qui l’aggressione incrina la fiducia di Alma in Dario e interrompe il confronto con Enzo. La notizia che è vivo non rimette le persone al loro posto: Enzo non è lì, Dario non può più rispondere del tubo con la sola parola. Se in stesura resta solo un rinvio comodo della partenza, il difetto resta anche senza morte.
 
-## Confini e prossimo unico task
+## Confini e registro storico dell'outline
 
 Riesame chiuso al livello dell’arco: mantengo la forma breve e i rifiuti, anticipo il quaderno alla decisione definitiva di Nora. Canali e successione sono stati specificati il 19 novembre in notes/ricognizione-delle-copie-comuni.md: copie di esercizio portate dai soci, prima passata incompleta, quaderno integrale a Nora prima della scelta e quadro ricevuto dai soci. Non una ricognizione già conclusa o una tenuta in scena convalidata; le copie non aprono il fascicolo di Enzo. Pianta esterna, dinamica e causa clinica conservano i limiti dell’11 novembre; le vecchie geometrie interne non le convalidano.
 
