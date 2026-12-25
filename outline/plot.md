@@ -10,7 +10,7 @@ acts:
 
 # Arco breve — riesame del 17 novembre 2026
 
-**Aggiornamento editoriale, 23 dicembre:** applicata la scelta del 21 dicembre: Enzo sopravvive; in 03 la famiglia lo dice vivo e ricoverato, senza prognosi nota ad Alma. 03 riveduto, 899 parole; 01–03 a 3363 e cinque gusci vuoti. Gesto, soccorso, offerta pagata e due rifiuti distinti invariati. Prossimo solo prima stesura 04, dal quaderno rinviato al mandato sulle copie comuni.
+**Aggiornamento editoriale, 25 dicembre:** Prima stesura di 04, Il giorno fissato: 740 parole. 4103 in quattro capitoli, 05–08 ancora vuoti. Il quaderno resta nella borsa, Ada parte all'ora fissata e i soci autorizzano le sole copie dei lavori firmati. In 03 Enzo è vivo e ricoverato, senza prognosi; gesto, soccorso, offerta pagata e due rifiuti distinti invariati. Prossimo solo prima stesura 05.
 
 ## Decisione
 

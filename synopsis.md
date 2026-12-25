@@ -1,8 +1,8 @@
 # Il giorno di chiusura
 
-## Stato editoriale — 23 dicembre 2026
+## Stato editoriale — 25 dicembre 2026
 
-01–03 in prima stesura, 03 riveduto: 1259, 1205 e 899 parole, totale 3363; cinque gusci vuoti. Il 23 dicembre è stata applicata la scelta del riesame del 21: **Enzo sopravvive**. Il messaggio familiare in 03 lo dice vivo e ricoverato, senza prognosi. Gesto, soccorso e fonte dell’autista non cambiano. Ristretto il secondo uso del foglio al punto contestato; restano il quadro mancato, il resoconto ricevuto e la richiesta che chiude il capitolo. Il quaderno non è ancora consegnato. Il prossimo task è la prima stesura di 04, non iniziata; nessuna build o traduzione.
+Prima stesura di 04, Il giorno fissato: 740 parole. 4103 in quattro capitoli, 05–08 ancora vuoti. In 03 Enzo è vivo e ricoverato, senza prognosi; gesto, soccorso e fonte dell'autista invariati. In 04 il quaderno resta con Alma, Nora non ritira il resoconto e Ada parte all'ora fissata. I soci autorizzano il confronto sulle copie comuni, che devono ancora arrivare. Prossimo task: prima stesura di 05, Il lavoro fatto. Nessuna build o traduzione.
 
 ## Sinossi di concept — tre frasi
 
