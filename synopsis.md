@@ -1,8 +1,8 @@
 # Il giorno di chiusura
 
-## Stato editoriale — 25 dicembre 2026
+## Stato editoriale — 27 dicembre 2026
 
-Prima stesura di 04, Il giorno fissato: 740 parole. 4103 in quattro capitoli, 05–08 ancora vuoti. In 03 Enzo è vivo e ricoverato, senza prognosi; gesto, soccorso e fonte dell'autista invariati. In 04 il quaderno resta con Alma, Nora non ritira il resoconto e Ada parte all'ora fissata. I soci autorizzano il confronto sulle copie comuni, che devono ancora arrivare. Prossimo task: prima stesura di 05, Il lavoro fatto. Nessuna build o traduzione.
+Prima stesura di 05, Il lavoro fatto: 871 parole. 4974 in cinque capitoli, 06–08 ancora vuoti. In 03 Enzo è vivo e ricoverato, senza prognosi; in 04 Ada parte all'ora fissata. In 05 arrivano le copie comuni, Alma distingue il flessibile non verificato dalla pulizia condivisa e Nora apre un quadro distinto dal proprio resoconto. I soci propongono cinque turni pagati. Nora vuole leggere prima di rispondere e il quaderno è ancora nella borsa. Prossimo task: prima stesura di 06, La copia di Nora. Nessuna build o traduzione.
 
 ## Sinossi di concept — tre frasi
 
