@@ -10,7 +10,7 @@ acts:
 
 # Arco breve — riesame del 17 novembre 2026
 
-**Aggiornamento editoriale, 27 dicembre:** Prima stesura di 05, Il lavoro fatto: 871 parole. 4974 in cinque capitoli, 06–08 ancora vuoti. La prima passata distingue due lavori, non chiude la ricognizione; cinque turni pagati offerti, Nora chiede di leggere prima di rispondere. Il quaderno è ancora in borsa. In 03 Enzo è vivo e ricoverato senza prognosi; gesto, soccorso e due rifiuti distinti invariati. Prossimo solo prima stesura 06.
+**Aggiornamento editoriale, 29 dicembre:** Prima stesura di 06, La copia di Nora: 832 parole. 5806 in sei capitoli, 07–08 ancora vuoti. Nora legge la copia integrale, propone un altro valutatore, può restare pagata e dissentire ma lascia l'incarico. Originale al tavolo, quadro incompleto, copia con Nora e chiavi del lavoro ai soci. In 03 Enzo è vivo e ricoverato senza prognosi. Prossimo solo prima stesura di 07: l'offerta per Alma resta valida, la sua scelta ancora aperta.
 
 ## Decisione
 
