@@ -10,7 +10,7 @@ acts:
 
 # Arco breve — riesame del 17 novembre 2026
 
-**Aggiornamento editoriale, 29 dicembre:** Prima stesura di 06, La copia di Nora: 832 parole. 5806 in sei capitoli, 07–08 ancora vuoti. Nora legge la copia integrale, propone un altro valutatore, può restare pagata e dissentire ma lascia l'incarico. Originale al tavolo, quadro incompleto, copia con Nora e chiavi del lavoro ai soci. In 03 Enzo è vivo e ricoverato senza prognosi. Prossimo solo prima stesura di 07: l'offerta per Alma resta valida, la sua scelta ancora aperta.
+**Aggiornamento editoriale, 31 dicembre:** Prima stesura di 07, Il mazzo di Alma: 653 parole. 6459 in sette capitoli, solo 08 vuoto. Alma potrebbe fare i cinque turni ma li rifiuta per raggiungere Ada. Il socio riceve quadro incompleto, allegati, originale e mazzo; macchina ferma e assistenza ancora da incaricare. In 03 Enzo è vivo e ricoverato senza prognosi. Prossimo solo 08: raggiungere Ada, senza rifare il primo tratto o far arrivare una soluzione dal porto.
 
 ## Decisione
 

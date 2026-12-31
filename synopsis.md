@@ -1,8 +1,8 @@
 # Il giorno di chiusura
 
-## Stato editoriale — 29 dicembre 2026
+## Stato editoriale — 31 dicembre 2026
 
-Prima stesura di 06, La copia di Nora: 832 parole. 5806 in sei capitoli, 07–08 ancora vuoti. Alma lascia il quaderno intero al tavolo. Nora legge la propria copia prima di decidere, chiede un altro valutatore e, senza ottenerlo, lascia l'incarico. Può ancora essere pagata e dissentire; porta via la copia e restituisce le chiavi del lavoro. Il quadro resta incompleto. Prossimo task: prima stesura di 07, Il mazzo di Alma. L'offerta ad Alma è ancora aperta; non ha dato risposta. Nessuna build o traduzione.
+Prima stesura di 07, Il mazzo di Alma: 653 parole. 6459 in sette capitoli; resta vuoto 08. Alma rinuncia ai cinque turni pagati per raggiungere Ada. Il socio riceve e rilegge il quadro incompleto senza farne un'autorizzazione alla ripartenza; riceve allegati, quaderno originale e chiavi di Alma. Assistenza ancora da incaricare, vecchio posto non garantito. Il viaggio non è cominciato. Prossimo task: prima stesura di 08, I giorni rimasti. Nessuna build o traduzione.
 
 ## Sinossi di concept — tre frasi
 
@@ -26,7 +26,7 @@ Nora lasciò l'incarico. Aveva ancora la stanza pagata e gli scatoloni sul tavol
 
 La pagina restringe il progetto a un **romanzo breve sulla consegna fallita**, non sostiene ancora il romanzo d'indagine più ampio promesso il 23 ottobre. Aggressione riconoscibile presto; il finale riguarda ciò che Alma consegna e ciò che non può ottenere da Nora. Non promette al lettore una ricostruzione completa del ricatto che poi risolve fuori campo. Sabotaggi, firma e richiesta personale restano nella cronologia privata candidata: non sono scoperte già costruite per il POV. Se si vorrà rimetterli al centro, occorrerà un altro arco, non più carta dentro questo.
 
-L'offerta e l'uscita di Nora sono ora in prima stesura (05–06). La scelta di Alma e la ricezione del quadro restano da stendere in 07.
+L'offerta, l'uscita di Nora e la consegna di Alma sono ora in prima stesura (05–07). L'incontro con Ada resta da stendere in 08.
 
 ## Registro storico delle scelte
 
