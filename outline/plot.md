@@ -10,7 +10,7 @@ acts:
 
 # Arco breve — riesame del 17 novembre 2026
 
-**Aggiornamento editoriale, 31 dicembre:** Prima stesura di 07, Il mazzo di Alma: 653 parole. 6459 in sette capitoli, solo 08 vuoto. Alma potrebbe fare i cinque turni ma li rifiuta per raggiungere Ada. Il socio riceve quadro incompleto, allegati, originale e mazzo; macchina ferma e assistenza ancora da incaricare. In 03 Enzo è vivo e ricoverato senza prognosi. Prossimo solo 08: raggiungere Ada, senza rifare il primo tratto o far arrivare una soluzione dal porto.
+**Aggiornamento editoriale, 1 gennaio 2027:** Prima stesura completa, 7355 parole in otto capitoli. 08 (896 parole) mette in scena l'incontro con Ada, il giorno senza tappa e la ripresa del cammino senza rifare il tratto perso. Nessuna soluzione dal porto o scena di ritorno. Prossimo task: rilettura diagnostica della stesura, non modifica dell'arco.
 
 ## Decisione
 

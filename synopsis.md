@@ -1,8 +1,8 @@
 # Il giorno di chiusura
 
-## Stato editoriale — 31 dicembre 2026
+## Stato editoriale — 1 gennaio 2027
 
-Prima stesura di 07, Il mazzo di Alma: 653 parole. 6459 in sette capitoli; resta vuoto 08. Alma rinuncia ai cinque turni pagati per raggiungere Ada. Il socio riceve e rilegge il quadro incompleto senza farne un'autorizzazione alla ripartenza; riceve allegati, quaderno originale e chiavi di Alma. Assistenza ancora da incaricare, vecchio posto non garantito. Il viaggio non è cominciato. Prossimo task: prima stesura di 08, I giorni rimasti. Nessuna build o traduzione.
+Prima stesura di 08, I giorni rimasti: 896 parole. 7355 in otto capitoli. Alma organizza il proprio arrivo la sera di J+2. Ada non rifà la tappa del faro; passano il giorno seguente senza zaini e riprendono il viaggio. Il biglietto di ritorno resta quello comprato a casa. Nessuna notizia risolutiva su Enzo o dal porto, lavoro al ritorno non garantito. Prossimo task: rilettura diagnostica d'insieme. Nessuna chiusura editoriale, build o traduzione.
 
 ## Sinossi di concept — tre frasi
 
@@ -26,7 +26,7 @@ Nora lasciò l'incarico. Aveva ancora la stanza pagata e gli scatoloni sul tavol
 
 La pagina restringe il progetto a un **romanzo breve sulla consegna fallita**, non sostiene ancora il romanzo d'indagine più ampio promesso il 23 ottobre. Aggressione riconoscibile presto; il finale riguarda ciò che Alma consegna e ciò che non può ottenere da Nora. Non promette al lettore una ricostruzione completa del ricatto che poi risolve fuori campo. Sabotaggi, firma e richiesta personale restano nella cronologia privata candidata: non sono scoperte già costruite per il POV. Se si vorrà rimetterli al centro, occorrerà un altro arco, non più carta dentro questo.
 
-L'offerta, l'uscita di Nora e la consegna di Alma sono ora in prima stesura (05–07). L'incontro con Ada resta da stendere in 08.
+L'offerta, l'uscita di Nora e la consegna di Alma sono in prima stesura (05–07), così come l'incontro con Ada e i giorni seguenti (08). Resta da valutare la tenuta dell'insieme.
 
 ## Registro storico delle scelte
 
